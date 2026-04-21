@@ -1,0 +1,251 @@
+/* ============================================================
+   CineXtix — Payment & Success Page Styles
+   ============================================================ */
+
+/* ---- PAYMENT LAYOUT ---- */
+.payment-layout {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 1.5rem 1.75rem 3rem;
+}
+
+/* ---- ERROR BOX ---- */
+.pay-error-box {
+  background: rgba(232,48,42,0.12);
+  border: 1px solid rgba(232,48,42,0.35);
+  border-radius: var(--r-md);
+  padding: 1rem 1.25rem;
+  margin-bottom: 1rem;
+  font-size: 14px;
+  color: #ff8880;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* ---- SECTION TITLES ---- */
+.pay-section-title {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--text3);
+  margin-bottom: 0.75rem;
+  margin-top: 1.75rem;
+}
+
+/* ---- SUMMARY ROWS ---- */
+.pay-summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+}
+.pay-summary-row:last-child { border-bottom: none; }
+.pay-summary-row .k { color: var(--text3); flex-shrink: 0; }
+.pay-summary-row .v { text-align: right; font-weight: 500; }
+.pay-summary-row.total .k { font-weight: 700; color: var(--text); font-size: 14px; }
+.pay-summary-row.total .v { font-weight: 800; color: var(--gold); font-size: 16px; }
+
+/* ---- PAYMENT METHODS ---- */
+.pay-methods-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+}
+.pay-method-btn {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
+  padding: 14px 8px;
+  background: rgba(255,255,255,0.03);
+  border: 1.5px solid var(--border2);
+  border-radius: var(--r-md);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.pay-method-btn:hover  { background: rgba(255,255,255,0.06); border-color: var(--border3); }
+.pay-method-btn.active {
+  background: var(--red-dim);
+  border-color: rgba(232,48,42,0.5);
+  box-shadow: 0 0 0 1px rgba(232,48,42,0.3);
+}
+/* Logo container — tiap brand punya warna BG sendiri */
+.pay-logo-wrap {
+  width: 80px; height: 32px;
+  border-radius: 6px;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.pay-logo-wrap svg { width: 100%; height: 100%; }
+.pay-logo-wrap.gopay   { background: #00AED6; }
+.pay-logo-wrap.ovo     { background: #4C3494; }
+.pay-logo-wrap.dana    { background: #118EEA; }
+.pay-logo-wrap.bca     { background: #005BAC; }
+.pay-logo-wrap.mandiri { background: #003087; }
+.pay-logo-wrap.cc      { background: #1A1F36; }
+.pay-name { font-size: 11px; font-weight: 600; color: var(--text2); text-align: center; }
+
+/* ---- SUBMIT AREA ---- */
+.pay-action { margin-top: 1.75rem; }
+.pay-secure-note {
+  text-align: center;
+  font-size: 12px;
+  color: var(--text4);
+  margin-top: 0.75rem;
+}
+
+/* ============================================================
+   SUCCESS PAGE
+   ============================================================ */
+
+.success-wrap {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 2.5rem 1.75rem 4rem;
+  text-align: center;
+}
+
+.success-icon-ring {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  animation: bounceIn 0.6s cubic-bezier(0.34,1.56,0.64,1) both;
+}
+@keyframes bounceIn {
+  0%   { transform: scale(0); opacity: 0; }
+  60%  { transform: scale(1.15); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.success-title {
+  font-family: var(--font-disp);
+  font-size: clamp(28px, 7vw, 44px);
+  letter-spacing: 3px;
+  color: var(--text);
+  margin-bottom: 0.75rem;
+}
+
+.success-sub {
+  font-size: 15px;
+  color: var(--text2);
+  line-height: 1.65;
+  margin-bottom: 1.75rem;
+}
+
+/* ---- TICKET CODE HIGHLIGHT ---- */
+.ticket-code-highlight {
+  background: linear-gradient(135deg, rgba(232,48,42,0.12), rgba(232,48,42,0.06));
+  border: 1.5px solid rgba(232,48,42,0.35);
+  border-radius: var(--r-xl);
+  padding: 1.5rem 2rem;
+  margin-bottom: 2rem;
+}
+.ticket-code-label {
+  font-size: 11px; font-weight: 700; letter-spacing: 1.5px;
+  text-transform: uppercase; color: var(--text3); margin-bottom: 10px;
+}
+.ticket-code-big {
+  font-family: var(--font-disp);
+  font-size: clamp(26px, 7vw, 38px);
+  letter-spacing: 6px;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+.ticket-code-note { font-size: 12px; color: var(--text3); }
+
+/* ---- E-TICKET ---- */
+.e-ticket {
+  background: var(--bg2);
+  border: 1px solid var(--border2);
+  border-radius: var(--r-xl);
+  overflow: hidden;
+  text-align: left;
+  box-shadow: var(--shadow-lg);
+  margin-bottom: 2rem;
+}
+
+.ticket-top {
+  background: linear-gradient(135deg, #1a0505, #2e0808, #1a0505);
+  padding: 1.75rem 1.5rem;
+  position: relative;
+  overflow: hidden;
+}
+.ticket-top::before {
+  content: 'CINEXTIX';
+  position: absolute; top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: var(--font-disp); font-size: 80px; letter-spacing: 10px;
+  color: rgba(255,255,255,0.04); pointer-events: none; white-space: nowrap;
+}
+.ticket-logo {
+  font-family: var(--font-disp); font-size: 13px; letter-spacing: 4px;
+  color: var(--red); margin-bottom: 0.75rem;
+}
+.ticket-movie-title {
+  font-family: var(--font-disp); font-size: clamp(20px, 5vw, 28px);
+  letter-spacing: 1px; line-height: 1.15; margin-bottom: 6px;
+}
+.ticket-genres { font-size: 12px; color: var(--text3); letter-spacing: 1px; }
+
+.ticket-body { padding: 1.5rem; }
+
+.ticket-qr {
+  width: 90px; height: 90px; margin: 0 auto 0.5rem;
+  background: rgba(255,255,255,0.06); border: 1px solid var(--border2);
+  border-radius: var(--r-sm);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+}
+
+.ticket-code {
+  text-align: center; font-family: var(--font-disp);
+  font-size: 22px; letter-spacing: 4px; margin-bottom: 1.25rem; color: var(--text);
+}
+
+/* Decorative divider */
+.ticket-divider {
+  display: flex; align-items: center; margin: 1.25rem -1.5rem;
+  position: relative;
+}
+.ticket-divider-line { flex: 1; height: 1px; border-top: 1px dashed var(--border2); }
+.ticket-notch {
+  width: 20px; height: 20px; border-radius: 50%;
+  background: var(--bg); flex-shrink: 0;
+}
+.ticket-notch.left  { margin-left: -10px; }
+.ticket-notch.right { margin-right: -10px; }
+
+.ticket-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 1rem 1.5rem;
+  margin-top: 1.25rem;
+}
+.tkt-cell-lbl {
+  font-size: 10px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 1px; color: var(--text3); margin-bottom: 3px;
+}
+.tkt-cell-val { font-size: 13px; font-weight: 600; line-height: 1.4; }
+.tkt-cell-val.gold { color: var(--gold); font-weight: 800; }
+
+/* ---- SUCCESS ACTIONS ---- */
+.success-actions {
+  display: flex; flex-direction: column; gap: 0.75rem;
+}
+.action-btn {
+  display: block; padding: 14px 24px;
+  border-radius: var(--r-md); font-size: 15px; font-weight: 700;
+  text-align: center; cursor: pointer; transition: all 0.2s;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid var(--border2); color: var(--text);
+}
+.action-btn:hover { background: rgba(255,255,255,0.1); border-color: var(--border3); }
+.action-btn.primary { background: var(--red); border-color: var(--red); color: #fff; }
+.action-btn.primary:hover { background: #ff3d36; border-color: #ff3d36; }
+
+/* ---- RESPONSIVE ---- */
+@media (max-width: 600px) {
+  .payment-layout { padding: 1.25rem 1rem 3rem; }
+  .pay-methods-grid { grid-template-columns: repeat(2, 1fr); }
+  .success-wrap { padding: 2rem 1rem 3rem; }
+  .ticket-grid { grid-template-columns: 1fr 1fr; gap: 0.875rem 1rem; }
+}
